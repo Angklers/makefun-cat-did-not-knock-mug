@@ -2,7 +2,7 @@ import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// The Cat Clearly Did Not Knock Over That Mug — one original picture, written to entry.png for the judge.
+// The Cat Clearly Did Not Knock Over That Mug — one original picture, copied to entry.png in the output dir for the judge.
 const description =
   "A chubby grey tabby sits perfectly calmly on the kitchen table beside a freshly knocked-over red coffee mug and a spreading spill, wearing its most innocent wide-eyed face, one paw suspiciously stained with coffee.";
 
